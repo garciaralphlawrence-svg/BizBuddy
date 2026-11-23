@@ -150,7 +150,7 @@ function buildDemoData() {
         { id: 'va1', email: 'va@bizbuddy.com', password: 'va12345', role: 'va', approvalStatus: 'approved' },
         { id: 'va2', email: 'daniel.okafor@bizbuddy.com', password: 'demo1234', role: 'va', approvalStatus: 'approved' },
         { id: 'va3', email: 'priya.raman@bizbuddy.com', password: 'demo1234', role: 'va', approvalStatus: 'approved' },
-        { id: 'va4', email: 'jamie.cruz@gmail.com', password: 'demo1234', role: 'va', approvalStatus: 'pending' }
+        { id: 'va4', email: 'jamie.cruz@example.com', password: 'demo1234', role: 'va', approvalStatus: 'pending' }
     ];
 
     const blankProfile = {
@@ -217,7 +217,7 @@ function buildDemoData() {
         va4: {
             ...blankProfile,
             name: 'Jamie Cruz',
-            email: 'jamie.cruz@gmail.com',
+            email: 'jamie.cruz@example.com',
             bio: 'Customer support lead moving into executive assistance.',
             skills: 'Inbox management, customer support, scheduling',
             tools: 'Zendesk, Google Workspace',
